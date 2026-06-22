@@ -1,12 +1,12 @@
-# 🚀 QuickAI – AI-Powered Productivity Platform
+# 🚀 AI Studio – AI-Powered Productivity Platform
 
-Welcome to **QuickAI**, an all-in-one AI-powered platform designed to enhance productivity through intelligent content generation, conversational AI, image creation, and advanced AI-driven tools. Built with a modern full-stack architecture, QuickAI provides users with a seamless and responsive experience powered by cutting-edge Large Language Models.
+Welcome to **AI Studio**, an all-in-one AI-powered platform designed to enhance productivity through intelligent content generation, conversational AI, image creation, and advanced AI-driven tools. Built with a modern full-stack architecture, AI Studio provides users with a seamless and responsive experience powered by cutting-edge Large Language Models.
 
 ---
 
 ## 🌟 Product Overview
 
-QuickAI brings together multiple AI capabilities into a single platform, enabling users to:
+AI Studio brings together multiple AI capabilities into a single platform, enabling users to:
 
 * Generate high-quality content instantly using AI.
 * Interact with intelligent conversational assistants.
@@ -97,8 +97,8 @@ The platform combines modern web technologies with powerful AI models to deliver
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/quickai.git
-cd quickai
+git clone https://github.com/your-username/ai-studio.git
+cd ai-studio
 ```
 
 ### Backend Setup
@@ -141,7 +141,7 @@ http://localhost:5173
 ## 📂 Project Structure
 
 ```text
-QuickAI/
+AI-Studio/
 ├── client/
 │   ├── src/
 │   ├── components/
@@ -216,4 +216,4 @@ This project is licensed under the MIT License.
 
 ---
 
-Built with ❤️ by Rishi Verma.
+Built with ❤️ by **Rishi Verma**.
